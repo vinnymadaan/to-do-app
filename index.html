@@ -8,13 +8,16 @@
 </head>
 <body>
 
-<div class="container">
+<div id="main" class="container">
 
 <h1>To-Do List</h1>
 
 <div class="input-group">
 <input id="taskId" type="text" placeholder="Enter your task">
-<button id="createBtn">Add</button>
+
+<input type="datetime-local" id="reminderTime">
+
+<button id="createBtn">Create Task</button>
 </div>
 
 <ul id="ulId"></ul>
